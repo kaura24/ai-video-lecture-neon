@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <!-- Daylight Financial Office Background Plate (Pre-defined Environment, No Person) -->
+  <rect width="960" height="540" fill="#DCE4EA"/>
+  <!-- Soft ceiling & glass window wall -->
+  <rect x="0" y="0" width="960" height="84" fill="#EDF2F5"/>
+  <g fill="#FFFFFF" opacity="0.85">
+    <rect x="52" y="18" width="140" height="16" rx="2"/>
+    <rect x="252" y="18" width="140" height="16" rx="2"/>
+    <rect x="568" y="18" width="140" height="16" rx="2"/>
+    <rect x="768" y="18" width="140" height="16" rx="2"/>
+  </g>
+  <!-- Office windows with vertical blinds -->
+  <rect x="28" y="84" width="904" height="206" fill="#F4F8FB"/>
+  <g stroke="#CFD9E2" stroke-width="2">
+    <line x1="156" y1="84" x2="156" y2="290"/>
+    <line x1="312" y1="84" x2="312" y2="290"/>
+    <line x1="468" y1="84" x2="468" y2="290"/>
+    <line x1="624" y1="84" x2="624" y2="290"/>
+    <line x1="780" y1="84" x2="780" y2="290"/>
+  </g>
+  <rect x="28" y="84" width="904" height="54" fill="#E3EBF1" opacity="0.65"/>
+  <!-- Mid-ground glass partition & pillar -->
+  <rect x="650" y="84" width="74" height="250" fill="#CBD5DE"/>
+  <rect x="28" y="274" width="904" height="96" fill="#C7D2DC"/>
+
+  <!-- Foreground Financial Desk Surface -->
+  <rect x="0" y="370" width="960" height="170" fill="#E9EEF2"/>
+  <rect x="0" y="370" width="960" height="8" fill="#B9C6D2"/>
+
+  <!-- Left Desk Monitor: Financial Dashboard / Line & Bar Charts -->
+  <rect x="150" y="184" width="276" height="186" rx="8" fill="#1C242C"/>
+  <rect x="162" y="196" width="252" height="156" rx="3" fill="#F8FAFC"/>
+  <rect x="162" y="196" width="252" height="22" fill="#23303E"/>
+  <circle cx="176" cy="207" r="4" fill="#FFD026"/>
+  <rect x="188" y="204" width="68" height="6" rx="2" fill="#9EB1C2"/>
+  <!-- Financial line chart panel -->
+  <rect x="252" y="226" width="154" height="72" rx="4" fill="#16222E"/>
+  <path d="M262 282 L284 266 L306 272 L328 248 L352 258 L376 238 L398 246" stroke="#4ADE80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M262 286 L288 276 L312 278 L340 264 L366 268 L398 256" stroke="#FFD026" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <!-- Left sidebar table & bottom bars -->
+  <rect x="170" y="226" width="74" height="118" rx="4" fill="#E9F0F5"/>
+  <rect x="178" y="236" width="52" height="6" rx="2" fill="#9BB0C1"/>
+  <rect x="178" y="250" width="58" height="5" rx="2" fill="#C4D3DF"/>
+  <rect x="178" y="262" width="46" height="5" rx="2" fill="#C4D3DF"/>
+  <rect x="178" y="274" width="54" height="5" rx="2" fill="#C4D3DF"/>
+  <rect x="252" y="304" width="154" height="40" rx="4" fill="#E9F0F5"/>
+  <rect x="266" y="324" width="14" height="14" fill="#5D7B95"/>
+  <rect x="288" y="318" width="14" height="20" fill="#5D7B95"/>
+  <rect x="310" y="312" width="14" height="26" fill="#125488"/>
+  <rect x="332" y="316" width="14" height="22" fill="#5D7B95"/>
+  <rect x="354" y="308" width="14" height="30" fill="#FFD026"/>
+  <!-- Monitor stand -->
+  <rect x="268" y="370" width="40" height="22" fill="#2A343E"/>
+  <rect x="236" y="390" width="104" height="8" rx="3" fill="#3B4754"/>
+
+  <!-- Center Reserved Subject Slot (Zero overlap with monitors) -->
+  <rect x="442" y="218" width="146" height="186" rx="18" fill="#1F262E" opacity="0.16" stroke="#1F262E" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <rect x="454" y="290" width="122" height="58" rx="6" fill="#191A16"/>
+  <text x="515" y="314" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="14" fill="#FFD026">인물 A·B·C·D</text>
+  <text x="515" y="336" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="12" fill="#F5F1E8">배치 자리 (고정)</text>
+
+  <!-- Right Desk Monitor: Brand & Corporate Screen -->
+  <rect x="604" y="184" width="268" height="186" rx="8" fill="#1C242C"/>
+  <rect x="616" y="196" width="244" height="156" rx="3" fill="#FFFFFF"/>
+  <rect x="616" y="196" width="244" height="22" fill="#F1F5F8"/>
+  <circle cx="678" cy="274" r="14" fill="#FFD026"/>
+  <text x="702" y="282" font-family="sans-serif" font-weight="900" font-size="22" fill="#4E5B68">금융사 사무실</text>
+  <rect x="718" y="370" width="40" height="22" fill="#2A343E"/>
+  <rect x="688" y="390" width="100" height="8" rx="3" fill="#3B4754"/>
+
+  <!-- Left Desk Document Folders -->
+  <rect x="24" y="264" width="110" height="118" rx="4" fill="#D5DFE7" stroke="#A6B7C6" stroke-width="2"/>
+  <rect x="34" y="276" width="13" height="96" rx="2" fill="#7D91A3"/>
+  <rect x="51" y="282" width="13" height="90" rx="2" fill="#C9A86A"/>
+  <rect x="68" y="274" width="14" height="98" rx="2" fill="#5B7285"/>
+  <rect x="86" y="280" width="13" height="92" rx="2" fill="#E3C67C"/>
+  <rect x="103" y="276" width="14" height="96" rx="2" fill="#9AAEC0"/>
+
+  <!-- Callout Badges showing Pre-defined Background Anchors -->
+  <g font-family="sans-serif" font-weight="800" font-size="14">
+    <rect x="42" y="96" width="212" height="32" rx="4" fill="#191A16"/>
+    <text x="56" y="117" fill="#FFD026">① 밝은 유리창 · 중립 채광</text>
+
+    <rect x="150" y="142" width="248" height="32" rx="4" fill="#191A16"/>
+    <text x="164" y="163" fill="#FFD026">② 뒤 듀얼 모니터 · 금융 차트</text>
+
+    <rect x="638" y="142" width="234" height="32" rx="4" fill="#191A16"/>
+    <text x="652" y="163" fill="#FFD026">③ 고정 색감 톤 (쿨그레이)</text>
+
+    <rect x="28" y="454" width="336" height="54" rx="5" fill="#191A16"/>
+    <text x="44" y="478" fill="#FFFFFF">사전 고정 배경 조건 (Background Plate)</text>
+    <text x="44" y="498" font-size="12" fill="#FFD026">인물 생성 전, 이 공간과 조명·모니터 배치를 먼저 정한다</text>
+  </g>
+</svg>

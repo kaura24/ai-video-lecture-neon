@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" fill="none">
+  <rect width="920" height="260" rx="10" fill="#1A1B17"/>
+  <g font-family="sans-serif" font-weight="800">
+    <rect x="24" y="190" width="114" height="46" rx="5" fill="#2F3129"/><text x="81" y="218" text-anchor="middle" font-size="13" fill="#F5F1E8">1. 도구 역할</text>
+    <rect x="150" y="164" width="114" height="72" rx="5" fill="#3B3D34"/><text x="207" y="198" text-anchor="middle" font-size="13" fill="#F5F1E8">2. 콘티·ID</text>
+    <rect x="276" y="138" width="114" height="98" rx="5" fill="#525446"/><text x="333" y="176" text-anchor="middle" font-size="13" fill="#FFD026">3. 시안 선정</text>
+    <rect x="402" y="112" width="114" height="124" rx="5" fill="#686A58"/><text x="459" y="156" text-anchor="middle" font-size="13" fill="#F5F1E8">4. AI 생성</text>
+    <rect x="528" y="86" width="114" height="150" rx="5" fill="#82846E"/><text x="585" y="136" text-anchor="middle" font-size="13" fill="#F5F1E8">5. 소리 제어</text>
+    <rect x="654" y="60" width="114" height="176" rx="5" fill="#B6B08E"/><text x="711" y="116" text-anchor="middle" font-size="13" fill="#1A1B17">6. 편집·검수</text>
+    <rect x="780" y="28" width="116" height="208" rx="5" fill="#FFD026"/><text x="838" y="96" text-anchor="middle" font-size="14" fill="#1A1B17">7. 실전 반복</text><text x="838" y="122" text-anchor="middle" font-size="11" fill="#3B3208">완성 품질 달성</text>
+  </g>
+  <path d="M80 176 L206 150 L332 124 L458 98 L584 72 L710 46 L838 18" stroke="#FFD026" stroke-width="3" stroke-dasharray="6 4"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" fill="none">
+  <rect width="880" height="300" rx="10" fill="#F5F1E8"/>
+  <rect x="20" y="24" width="240" height="252" rx="8" fill="#1A1B17"/>
+  <text x="40" y="56" font-family="sans-serif" font-weight="800" font-size="16" fill="#FFD026">1. 영상 생성 (택1 필수)</text>
+  <rect x="36" y="74" width="208" height="84" rx="6" fill="#2B2D26" stroke="#FFD026" stroke-width="2"/>
+  <text x="50" y="100" font-family="sans-serif" font-weight="800" font-size="14" fill="#F5F1E8">Antigravity (Gemini)</text>
+  <text x="50" y="122" font-family="sans-serif" font-size="12" fill="#FFD026">→ Veo / Google Flow</text>
+  <text x="50" y="144" font-family="sans-serif" font-size="11" fill="#C8C4B6">무료 일50 / Pro 월+1,000</text>
+  <rect x="36" y="174" width="208" height="84" rx="6" fill="#2B2D26" stroke="#6B6D62" stroke-width="1.5"/>
+  <text x="50" y="200" font-family="sans-serif" font-weight="800" font-size="14" fill="#F5F1E8">GPT Plus 이상</text>
+  <text x="50" y="222" font-family="sans-serif" font-size="12" fill="#EAE4D6">→ Sora 영상 생성</text>
+  <text x="50" y="244" font-family="sans-serif" font-size="11" fill="#C8C4B6">둘 중 하나만 유료면 가능</text>
+
+  <path d="M268 150h36" stroke="#1A1B17" stroke-width="3" marker-end="url(#arr)"/>
+  <rect x="312" y="24" width="244" height="252" rx="8" fill="#EAE4D6" stroke="#1A1B17" stroke-width="2"/>
+  <text x="332" y="56" font-family="sans-serif" font-weight="800" font-size="16" fill="#1A1B17">2. 메시지 카드 · 편집</text>
+  <rect x="328" y="76" width="212" height="82" rx="6" fill="#FFFFFF" stroke="#BDB9AA" stroke-width="1.5"/>
+  <text x="342" y="102" font-family="sans-serif" font-weight="800" font-size="14" fill="#1A1B17">HyperFrames</text>
+  <text x="342" y="124" font-family="sans-serif" font-size="12" fill="#4E4E44">정지형 정보 카드 로컬 렌더</text>
+  <text x="342" y="144" font-family="sans-serif" font-size="11" fill="#59594E">HTML/CSS/JS → 무음 MP4</text>
+  <rect x="328" y="174" width="212" height="82" rx="6" fill="#FFFFFF" stroke="#BDB9AA" stroke-width="1.5"/>
+  <text x="342" y="200" font-family="sans-serif" font-weight="800" font-size="14" fill="#1A1B17">FFmpeg + 스킬</text>
+  <text x="342" y="222" font-family="sans-serif" font-size="12" fill="#4E4E44">신 조립 · 자막 · 노멀라이저</text>
+  <text x="342" y="244" font-family="sans-serif" font-size="11" fill="#59594E">오픈소스 무료 로컬 실행</text>
+
+  <path d="M564 150h36" stroke="#1A1B17" stroke-width="3"/>
+  <rect x="608" y="24" width="252" height="252" rx="8" fill="#FFD026"/>
+  <text x="628" y="56" font-family="sans-serif" font-weight="800" font-size="16" fill="#1A1B17">3. 소리 도구 (역할 분리)</text>
+  <rect x="624" y="74" width="220" height="54" rx="6" fill="#1A1B17"/>
+  <text x="638" y="97" font-family="sans-serif" font-weight="800" font-size="13" fill="#FFD026">나레이션 (권장) · ElevenLabs</text>
+  <text x="638" y="116" font-family="sans-serif" font-size="11" fill="#F5F1E8">API로 빠르고 자연스러운 한국어</text>
+  <rect x="624" y="138" width="220" height="54" rx="6" fill="#F5F1E8"/>
+  <text x="638" y="161" font-family="sans-serif" font-weight="800" font-size="13" fill="#1A1B17">로컬 TTS · Qwen TTS</text>
+  <text x="638" y="180" font-family="sans-serif" font-size="11" fill="#59594E">무료 로컬 실행 (CPU 속도 느림)</text>
+  <rect x="624" y="202" width="220" height="56" rx="6" fill="#1A1B17"/>
+  <text x="638" y="225" font-family="sans-serif" font-weight="800" font-size="13" fill="#FFD026">배경음악 · Suno</text>
+  <text x="638" y="244" font-family="sans-serif" font-size="11" fill="#F5F1E8">전문 BGM 생성 가장 이상적</text>
+</svg>
